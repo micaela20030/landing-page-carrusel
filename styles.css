@@ -1,0 +1,372 @@
+/* estilos generales */
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Nunito", sans-serif;
+
+  background-image: url(./imagenes/image-hero-desktop.jpg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  /* background-position: top */
+}
+
+.hidden {
+  display: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  /* text-decoration: underline; */
+  border-bottom: 3px solid #e58411;
+  color: #e58411;
+}
+
+/* clases de ayuda */
+.wrapper {
+  margin: 0 auto;
+  width: min(100% - 64px, 1448px);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 32px;
+}
+
+.header-navegacion {
+  display: flex;
+  gap: 32px;
+  width: fit-content;
+}
+
+/* PORTADA */
+.portada {
+  height: 900px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+
+  margin-top: 16px;
+}
+
+.portada h1 {
+  font-size: 81px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.portada p {
+  color: #e58411;
+  font-size: 24px;
+  text-align: center;
+  font-weight: 400;
+}
+
+.portada p span {
+  display: block;
+}
+
+.portada p strong {
+  border-bottom: 3px solid #e58411;
+  /* text-decoration: underline; */
+}
+
+/* BUSQUEDA */
+.busqueda {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  width: 100%;
+  max-width: 343px;
+  padding: 6px;
+
+  border: 2px solid #e58411;
+  background-color: #f3efe9;
+  border-radius: 999px;
+}
+
+.busqueda input[type="text"] {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 8px 24px;
+  outline: none;
+}
+
+.busqueda button {
+  background-color: #e58411;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.busqueda input[type="text"]::placeholder {
+  color: #8d8d8d;
+}
+
+/* BENEFICIOS */
+.beneficios {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 64px;
+  gap: 64px;
+  height: 400px;
+}
+
+.beneficios h2 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.beneficio {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  max-width: 574px;
+}
+
+.beneficio a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+}
+
+/* PRODUCTOS */
+.productos {
+  background-color: rgb(245, 245, 245);
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 64px;
+  text-align: center;
+}
+
+.productos a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0px auto;
+}
+
+.productos-contenedor {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.producto {
+  background-color: rgb(236, 236, 236);
+  border-radius: 15px;
+  width: 275px;
+}
+
+.producto-contenido {
+  background-color: white;
+  padding: 25px 35px;
+  border-radius: 0px 0px 15px 15px;
+  text-align: left;
+}
+
+.producto-contenido h3 {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.producto-contenido p {
+  color: #e58411;
+  font-weight: 400;
+  font-size: 26px;
+}
+
+.producto-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 20px;
+  padding: 10px 0px;
+}
+
+/* EXPERIENCIAS */
+.experiencias {
+  display: flex;
+  align-items: center;
+  padding: 64px 0;
+  gap: 96px;
+}
+
+.experiencias img {
+  transition: filter 0.3s ease;
+}
+
+.experiencias img:hover {
+  filter: drop-shadow(0 0 16px #e58411aa);
+}
+
+.experiencias-contenido {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  max-width: 574px;
+}
+
+.experiencias-contenido h3 {
+  text-transform: uppercase;
+  font-size: 16px;
+  color: #e58411;
+}
+
+.experiencias-contenido h2 {
+  font-size: 54px;
+  font-weight: 700;
+}
+
+.experiencias-contenido p {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.experiencias-contenido a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  width: fit-content;
+
+  font-size: 14px;
+  font-weight: 700;
+  color: #e58411;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #f7f7f7;
+}
+
+.footer-contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 24px;
+}
+
+.footer-contenido span {
+  font-weight: 500;
+}
+
+.footer-contenido nav {
+  display: flex;
+  gap: 32px;
+}
+
+.footer-contenido .redes-sociales {
+  display: flex;
+  gap: 16px;
+}
+
+.galeria {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  height: 500px;
+  overflow: hidden;
+}
+
+.boton-anterior {
+  position: absolute;
+  top: 45%;
+  left: 16px;
+}
+
+.boton-siguiente {
+  position: absolute;
+  top: 45%;
+  right: 16px;
+}
+
+.btn-img-carrusel {
+  border: solid 2px #e5861162;
+  background-color: #ffab4462;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+
+  transition: background-color 0.3s ease;
+}
+
+.btn-img-carrusel:hover {
+  border: solid 2px #e58411;
+  background-color: #ffab44;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#img-carrusel {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transition: opacity 0.5s ease;
+}
+
+.fade {
+  opacity: 0;
+}
+
+@media (max-width: 768px) {
+  body {
+    background-image: url(./imagenes/image-hero-mobile2.webp);
+  }
+
+  .header-navegacion {
+    display: none;
+  }
+
+  .header-iconos {
+    display: flex;
+    gap: 16px;
+  }
+
+  .header-menu {
+    display: inline;
+  }
+
+  .portada {
+    height: 555px;
+  }
+
+  .portada h1 {
+    font-size: 36px;
+  }
+
+  .portada p {
+    font-size: 24px;
+  }
+
+  .experiencias {
+    flex-direction: column;
+  }
+
+  .footer-contenido {
+    flex-direction: column-reverse;
+    gap: 32px;
+    padding: 64px 0 32px 0;
+  }
+}
